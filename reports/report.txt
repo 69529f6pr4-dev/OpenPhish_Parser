@@ -1,0 +1,15 @@
+OPENPHISH MONITORING REPORT
+========================================
+Start time: 2026-12-13 16:17:11.595801
+Finish time: 2026-12-13 17:17:11.600769
+Duration: 1 hour
+Unique URLs: 300
+Total records: 300
+
+TOP 3 DETECTED BRANDS:
+Facebook: 12
+Instagram: 2
+Netflix: 2
+
+NOTE:
+Brand identification is approximate and based on URL domains.
